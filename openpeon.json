@@ -1,0 +1,51 @@
+{
+  "cesp_version": "1.0",
+  "name": "minecraft_villager",
+  "display_name": "Minecraft Villager",
+  "version": "1.0.0",
+  "description": "Villager sound pack from Minecraft.",
+  "author": {
+    "name": "Eric Keränen",
+    "github": "Mahamurahti"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/villager_idle1.ogg", "label": "Huh." },
+        { "file": "sounds/villager_idle2.ogg", "label": "Huuh." },
+        { "file": "sounds/villager_idle3.ogg", "label": "Hm." }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/villager_accept1.ogg", "label": "Huh!" },
+        { "file": "sounds/villager_accept2.ogg", "label": "Huh huh!" },
+        { "file": "sounds/villager_accept3.ogg", "label": "Hm!" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/villager_deny1.ogg", "label": "Hrr." },
+        { "file": "sounds/villager_deny2.ogg", "label": "Mmh." },
+        { "file": "sounds/villager_deny3.ogg", "label": "Huh?" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/villager_trade1.ogg", "label": "Hm?" },
+        { "file": "sounds/villager_trade2.ogg", "label": "Hu?" },
+        { "file": "sounds/villager_trade3.ogg", "label": "Hhuh?" }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        { "file": "sounds/villager_hurt1.ogg", "label": "Uh." },
+        { "file": "sounds/villager_hurt2.ogg", "label": "Uhh." },
+        { "file": "sounds/villager_hurt3.ogg", "label": "UH." },
+        { "file": "sounds/villager_hurt4.ogg", "label": "uh." }
+      ]
+    }
+  }
+}
