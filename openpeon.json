@@ -2,7 +2,7 @@
   "cesp_version": "1.0",
   "name": "minecraft_villager",
   "display_name": "Minecraft Villager",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Villager sound pack from Minecraft.",
   "author": {
     "name": "Eric Keränen",
@@ -12,6 +12,13 @@
   "language": "en",
   "categories": {
     "session.start": {
+      "sounds": [
+        { "file": "sounds/villager_idle1.ogg", "label": "Huh." },
+        { "file": "sounds/villager_idle2.ogg", "label": "Huuh." },
+        { "file": "sounds/villager_idle3.ogg", "label": "Hm." }
+      ]
+    },
+    "task.acknowledge": {
       "sounds": [
         { "file": "sounds/villager_idle1.ogg", "label": "Huh." },
         { "file": "sounds/villager_idle2.ogg", "label": "Huuh." },
